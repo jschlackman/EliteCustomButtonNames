@@ -66,7 +66,7 @@
 	<Joy_27>SCGR F1</Joy_27>
 	<Joy_28>SCGR F2</Joy_28>
 	<Joy_29>SCGR F3</Joy_29>
-	<Joy_ZAxis>SCGR THROTTLE</Joy_ZAxis>	
+	<Joy_ZAxis>SCGR THROTTLE [x52prou]</Joy_ZAxis>	
 
 	<!-- FSM-GA -->
 	<Joy_41>FSM HDG</Joy_41>

@@ -7,7 +7,7 @@
 	<Joy_VAxis>RGNX VAxis</Joy_VAxis>
 	<Joy_XAxis>RGNX [x52prox]</Joy_XAxis>
 	<Joy_YAxis>RGNX [x52proy]</Joy_YAxis>
-	<Joy_ZAxis>RGNX Throttle</Joy_ZAxis>
+	<Joy_ZAxis>RGNX Throttle [x52prou]</Joy_ZAxis>
 	<Joy_POV1Up>RGNX A1 [ps4PadU]</Joy_POV1Up>
 	<Joy_POV1Right>RGNX A1 [ps4PadR]</Joy_POV1Right>
 	<Joy_POV1Down>RGNX A1 [ps4PadD]</Joy_POV1Down>
