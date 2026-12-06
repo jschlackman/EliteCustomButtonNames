@@ -55,8 +55,8 @@
 	<Joy_18>SCGR C1 [x52b22]</Joy_18>
 	<Joy_19>SCGR C1 [x52b23]</Joy_19>
 	<Joy_20>SCGR C1 PUSH</Joy_20>
-	<Joy_21>SCGR RAPIDFIRE PUSH</Joy_21>
-	<Joy_22>SCGR RAPIDFIRE PULL</Joy_22>
+	<Joy_21>SCGR RAPID [x52prob1] PUSH</Joy_21>
+	<Joy_22>SCGR RAPID [x52prob1] PULL</Joy_22>
 	
 	<!-- GNX (base) -->
 	<Joy_23>SCGR En1 [x52prob19][ps4PadU]</Joy_23>

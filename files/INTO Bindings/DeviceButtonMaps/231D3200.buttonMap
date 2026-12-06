@@ -44,8 +44,8 @@
 	<Joy_18>RGNX C1 [x52b22]</Joy_18>
 	<Joy_19>RGNX C1 [x52b23]</Joy_19>
 	<Joy_20>RGNX C1 Click</Joy_20>
-	<Joy_21>RGNX Push Brake</Joy_21>
-	<Joy_22>RGNX Pull Brake</Joy_22>
+	<Joy_21>RGNX Rapid [x52prob1] Push</Joy_21>
+	<Joy_22>RGNX Rapid [x52prob1] Pull</Joy_22>
 	<Joy_23>RGNX En1 [x52prob19][ps4PadU]</Joy_23>
 	<Joy_24>RGNX En1 [x52prob19][ps4PadD]</Joy_24>
 	<Joy_25>RGNX En2 [ps4PadU]</Joy_25>
