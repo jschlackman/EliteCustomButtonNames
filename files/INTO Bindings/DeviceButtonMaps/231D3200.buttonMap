@@ -1,7 +1,7 @@
 <!-- VKB Gladiator NXT EVO Space Combat Grip Premium OmniThrottle (Right) -->
 <Root>
-	<Joy_RXAxis>RGNX Thumbstick X</Joy_RXAxis>
-	<Joy_RYAxis>RGNX Thumbstick Y</Joy_RYAxis>
+	<Joy_RXAxis>RGNX Thumb X [ps4RXAxis]</Joy_RXAxis>
+	<Joy_RYAxis>RGNX Thumb Y [ps4RYAxis]</Joy_RYAxis>
 	<Joy_RZAxis>RGNX [x52prorz]</Joy_RZAxis>
 	<Joy_UAxis>RGNX UAxis</Joy_UAxis>
 	<Joy_VAxis>RGNX VAxis</Joy_VAxis>
