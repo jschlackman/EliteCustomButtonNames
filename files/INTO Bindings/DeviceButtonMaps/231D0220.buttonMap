@@ -35,8 +35,8 @@
 	<Joy_POV4Right>SCGR C1 [ps4PadR]</Joy_POV4Right>
 	<Joy_POV4Down>SCGR C1 [ps4PadD]</Joy_POV4Down>
 	<Joy_POV4Left>SCGR C1 [ps4PadL]</Joy_POV4Left>
-	<Joy_1>SCGR FIRE 1</Joy_1>
-	<Joy_2>SCGR FIRE 2</Joy_2>
+	<Joy_1>SCGR FIRE 1 [x52prob1]</Joy_1>
+	<Joy_2>SCGR FIRE 2 [x52prob15]</Joy_2>
 	<Joy_3>SCGR A2 (thumb red)</Joy_3>
 	<Joy_4>SCGR B1 (right side)</Joy_4>
 	<Joy_5>SCGR D1 (pinky)</Joy_5>
